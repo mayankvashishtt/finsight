@@ -1,0 +1,15 @@
+# Note: FinRL is installed separately via `pip install -e ./FinRL`
+# These are the additional dependencies for the FinSight product layer.
+
+# Already installed by FinRL but listed for clarity:
+gymnasium>=0.29.0
+numpy>=1.24.0
+pandas>=2.0.0
+stable-baselines3>=2.1.0
+yfinance>=0.2.0
+matplotlib>=3.7.0
+
+# FinSight-specific:
+scipy>=1.10.0
+scikit-learn>=1.3.0
+tabulate>=0.9.0

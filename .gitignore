@@ -1,0 +1,42 @@
+# FinRL (users clone it themselves)
+FinRL/
+
+# Generated output (user-specific)
+output/
+models/
+trained_models/
+results/
+datasets/
+tensorboard_log/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+
+# C++ build
+engine/build/
+*.so
+*.dylib
+*.o
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Claude Code
+.claude/
+
+# Env
+.env
+*.env
